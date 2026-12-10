@@ -4,6 +4,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## 26.12.1 - 2026-12-10
+
+### <!-- 0 -->🚀 Features
+
+* **comfy**: Bump to v0.48.0
+  * <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0>
+
 ## 26.12.0 - 2026-12-07
 
 ### <!-- 0 -->🚀 Features
