@@ -4,7 +4,20 @@
 
 All notable changes to this project will be documented in this file.
 
-## 26.12.1 - 2026-12-10
+## 26.12.2 - 2026-12-11
+
+### <!-- 0 -->🚀 Features
+
+* **extensions**: Add `kandinsky-imagesr` extension
+  * <https://github.com/kandinskylab/kandinsky-image-sr>
+
+### <!-- 1 -->🐛 Bug Fixes
+
+* **lora-manager**: Add allowed hosts setting
+  * LoRA Manager now rejects API requests whose `Host` header is not allowed (`403 Forbidden Host header`).
+  * Default `LORA_MANAGER_ALLOWED_HOSTS` to `localhost` and document custom domains usage.
+
+## 26.12.1 - 2026-12-11
 
 ### <!-- 0 -->🚀 Features
 
