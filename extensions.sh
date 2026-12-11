@@ -43,3 +43,4 @@ install_extension comfyui-tooling-nodes https://github.com/Acly/comfyui-tooling-
 install_extension comfyui-ultimatesdupscale https://github.com/ssitu/ComfyUI_UltimateSDUpscale.git
 install_extension comfyui-videohelpersuite https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git
 install_extension comfyui-wanvideowrapper https://github.com/kijai/ComfyUI-WanVideoWrapper.git
+install_extension kandinsky-imagesr https://github.com/kandinskylab/kandinsky-image-sr.git

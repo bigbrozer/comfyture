@@ -411,9 +411,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/11/79/936af42edf90a7b
 
 [[packages]]
 name = "diffusers"
-version = "0.35.2"
-sdist = { url = "https://files.pythonhosted.org/packages/03/68/288ca23c7c05c73e87ffe5efffc282400ac9b017f7a9bb03883f4310ea15/diffusers-0.35.2.tar.gz", upload-time = 2025-10-15T04:05:17Z, size = 3366711, hashes = { sha256 = "30ecd552303edfcfe1724573c3918a8462ee3ab4d529bdbd4c0045f763affded" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/2a/2e/38d9824f8c6bb048c5ba21c6d4da54c29c162a46b58b3ef907a360a76d3e/diffusers-0.35.2-py3-none-any.whl", upload-time = 2025-10-15T04:05:14Z, size = 4121649, hashes = { sha256 = "d50d5e74fdd6dcf55e5c1d304bc52cc7c2659abd1752740d736d7b54078b4db5" } }]
+version = "0.43.0"
+sdist = { url = "https://files.pythonhosted.org/packages/70/73/5c04831659fc448c7cba0cc12b99c1dfed69c3069f93159589c91cee6840/diffusers-0.43.0.tar.gz", upload-time = 2026-11-12T05:18:33Z, size = 5389433, hashes = { sha256 = "09b997c0e3ec775caf0604313613f7b64513dae1d54a9a083a4f2112072e539c" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/6f/11/c07b85f2de44a3b554531e8f6d227082faf4cbd2715b0d35fbe64ae202be/diffusers-0.43.0-py3-none-any.whl", upload-time = 2026-11-12T05:18:31Z, size = 6518637, hashes = { sha256 = "8afb8ff1b09d693854de0412d8bdc94fc9e6e6e4efefb2386c616f64a4dc9ac6" } }]
 
 [[packages]]
 name = "dill"

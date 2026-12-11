@@ -128,6 +128,11 @@ moviepy
 -r "https://raw.githubusercontent.com/1038lab/ComfyUI-QwenVL/refs/heads/main/requirements.txt"
 transformers>=4.57.0
 
+# kandinsky-imagesr
+# https://github.com/kandinskylab/kandinsky-image-sr
+#-r ""
+diffusers>=0.41.0
+
 # res4lyf
 # https://github.com/ClownsharkBatwing/RES4LYF
 -r "https://raw.githubusercontent.com/ClownsharkBatwing/RES4LYF/refs/heads/main/requirements.txt"
